@@ -58,7 +58,7 @@ function moveTile(index) {
 // Reveal surprise message
 function revealMessage() {
   const msg = document.getElementById("message");
-  msg.textContent = "💖 Happy Birthday Aadhuu 🤍🎂✨";
+  msg.textContent = "check your bag for 🎁";
   msg.style.opacity = 1;
 }
 
